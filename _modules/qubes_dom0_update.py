@@ -195,7 +195,7 @@ def _sanitize_output(output):
         output = output[5:]
     if output.endswith("\033[0m"):
         output = output[:-4]
-    output = output[:3000] # arbitrary limit
+    output = output[:300000] # arbitrary limit
     allowed_chars = string.printable
     return "".join((c if c in allowed_chars else "_") for c in output)
 
